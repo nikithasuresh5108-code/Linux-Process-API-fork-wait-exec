@@ -85,6 +85,8 @@ Test the C Program for the desired output.
 
 
 
+<img width="921" height="762" alt="Screenshot 2026-12-07 101248" src="https://github.com/user-attachments/assets/0f2ca66e-89a5-4df2-85d1-9c69f215dc14" />
+
 
 
 
